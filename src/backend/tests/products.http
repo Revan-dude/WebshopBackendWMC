@@ -1,0 +1,15 @@
+GET http://localhost:3001/api/products
+
+###
+POST http://localhost:3001/api/products
+Content-Type: application/json
+
+{"name":"Maus","price":19.90,"inStock":true}
+
+###
+DELETE http://localhost:3001/api/products/1
+
+###
+POST http://localhost:3001/api/products/mock
+
+
